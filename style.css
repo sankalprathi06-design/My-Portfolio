@@ -8,7 +8,7 @@
 body {
     font-family: Arial, sans-serif;
     background-color: #111827;
-    color: white;
+    color: rgb(230, 220, 220);
 }
 
 nav {
@@ -16,7 +16,7 @@ nav {
     justify-content: space-between;
     align-items: center;
     padding: 20px 50px;
-    background-color: #172538;
+    background-color: #283951;
 }
 
 nav ul {
@@ -31,7 +31,7 @@ nav a {
 }
 
 nav a:hover {
-    color: #3b82f6;
+    color: #e2ea0c;
 }
 
 section {
@@ -52,7 +52,7 @@ section {
 }
 
 #home h2 {
-    color: #3b82f6;
+    color: #0061fe;
     margin-bottom: 15px;
 }
 
